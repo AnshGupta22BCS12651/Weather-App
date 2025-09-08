@@ -58,20 +58,6 @@
     1.  Commit and push the branch you created
     1.  Raise a pull request, comparing your new created branch with our original master branch [here](https://github.com/RNtaate/Weather-App)
 
-## ✒️  Authors
 
-👤 **Roy Ntaate**
 
-- Github: [@RNtaate](https://github.com/RNtaate)
-- Twitter: [@RNtaate](https://twitter.com/RNtaate)
-- Linkedin: [roy-ntaate](https://linkedin.com/in/roy-ntaate)
 
-## Show your support
-
-Give a ⭐️ if you like this project!
-
-## Acknowledgements
-
-- This project was originally taken from [the Odin project](https://www.theodinproject.com/courses/javascript/lessons/weather-app).
-
-- This project was inspired by the [Microverse](https:www.microverse.org) program
